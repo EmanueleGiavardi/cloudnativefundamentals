@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/niccolovlnt/cloudnativefundamentals.git
+    repoURL: https://github.com/EmanueleGiavardi/cloudnativefundamentals.git
     targetRevision: main
     path: lesson3/manifests
   destination:
@@ -17,6 +17,6 @@ spec:
   syncPolicy:
     automated:
       prune: true
-      selfHeal: true
+      selfHeal: False
     syncOptions:
       - CreateNamespace=true
